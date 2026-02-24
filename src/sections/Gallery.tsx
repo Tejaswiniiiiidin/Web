@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { Dialog, DialogContent } from '@/components/ui/dialog';
 import { X, ZoomIn } from 'lucide-react';
+import image1 from ''
 
 const Gallery = () => {
   const [selectedImage, setSelectedImage] = useState<string | null>(null);
@@ -42,7 +43,7 @@ const Gallery = () => {
       caption: 'Our Shop Display',
     },
     {
-      src: '/public/Img10/festivalSp.png',
+      src: '/public/Img10/festivalSp.',
       alt: 'Festival Specials',
       caption: 'Festival Specials',
     },
